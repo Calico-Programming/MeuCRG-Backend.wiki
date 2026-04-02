@@ -1,4 +1,4 @@
-[MeuCRG](#adicionar link para site) é um sistema para gerenciamento anônimo de notas acadêmicas, permitindo que alunos acompanhem seu Coeficiente de Rendimento Geral (CRG) e contribuam, opcionalmente, com dados para análises estatísticas coletivas.
+[MeuCRG](#) é um sistema para gerenciamento anônimo de notas acadêmicas, permitindo que alunos acompanhem seu Coeficiente de Rendimento Geral (CRG) e contribuam, opcionalmente, com dados para análises estatísticas coletivas.
 
 Esta documentação descreve o processo de concepção, definição e construção do sistema, incluindo requisitos, regras de negócio e estrutura funcional.
 
