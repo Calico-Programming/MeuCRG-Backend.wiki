@@ -15,16 +15,16 @@ Esta documentação descreve o processo de concepção, definição e construç�
 
 A documentação está organizada de acordo com o processo de desenvolvimento do sistema, acompanhando a evolução desde a concepção até a confecção do produto final.
 
-1. [Concepção](1.Concepção.md) [[1.Concepção]]
-2. Levantamento de Requisitos
-3. Modelagem
-4. Tecnologias
-5. Estruturação dos Dados
-6. Sitemap
-7. Prototipação
-8. Desenvolvimento
-9. Testes
-10. Deploy
+- [[1.Concepção]]
+- Levantamento de Requisitos
+- Modelagem
+- Tecnologias
+- Estruturação dos Dados
+- Sitemap
+- Prototipação
+- Desenvolvimento
+- Testes
+- Deploy
 
 ## Equipe de Desenvolvimento
 
