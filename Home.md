@@ -31,7 +31,7 @@ A documentação está organizada de acordo com o processo de desenvolvimento do
 A equipe de desenvolvimento é composta por alunos de graduação da Universidade Federal do Pará, que se reuniram em iniciativa própria para a realização deste projeto. Os componentes da equipe são:
 
 - Kamila Sarmanho ([kmiepng](https://github.com/kmiepng)) - Backend
-- Murilo Henrique ([murilo-henrique060]([murilo-henrique060](https://github.com/murilo-henrique060))) - Backend
+- Murilo Henrique ([murilo-henrique060](https://github.com/murilo-henrique060)) - Backend
 - Nathielly Castro ([nathil](https://github.com/nathil)) - Frontend
 - Taygo Cezar ([firefly](https://github.com/TaygoCezar)) - Frontend
 
