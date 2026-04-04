@@ -18,13 +18,13 @@ A documentação está organizada de acordo com o processo de desenvolvimento do
 - [[1.Concepção]]
 - [[2.Requisitos]]
 - [[3.Casos de Uso]]
-- Tecnologias
-- Estruturação dos Dados
-- Sitemap
-- Prototipação
-- Desenvolvimento
-- Testes
-- Deploy
+- [[4.Tecnologias]]
+- 5.Estruturação dos Dados
+- 6.Sitemap
+- 7.Prototipação
+- 8.Desenvolvimento
+- 9.Testes
+- 10.Deploy
 
 ## Equipe de Desenvolvimento
 
